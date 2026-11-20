@@ -10,6 +10,7 @@ auto-accept-architect: false
 
 edit-format: diff        
 map-tokens: 1024
+auto-commits: false
 
 model-settings:
   - name: openai/Qwen/Qwen3-Coder-30B-A3B-Instruct
